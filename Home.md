@@ -7,4 +7,4 @@ On the GitHub Wiki, I will post other useful topics like usage examples, additio
 
 You'll find API documentation on **https://barrel.wiki**.
 
-Also check out the [**GitHub Discussions**](https://github.com/aydwi/barrel/discussions) page.
+Also check out [**GitHub Discussions**](https://github.com/aydwi/barrel/discussions).
