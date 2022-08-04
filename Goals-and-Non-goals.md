@@ -19,11 +19,3 @@
 1. Provide a comprehensive API to the entirety of Homebrew at all times; Homebrew is enormous, I am a graduate student and work on Barrel in my spare time. API support will be on a best-effort and community recommendation basis.
 
 2. Support Linuxbrew or non-Apple platforms.
-
-&nbsp;
-
-# Undecided (as of now)
-
-1. Provide versioned APIs for different major releases of Homebrew.
-
-
