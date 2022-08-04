@@ -1,1 +1,1 @@
-TEST
+API documentation: https://barrel.wiki
