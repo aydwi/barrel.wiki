@@ -1,4 +1,3 @@
-&nbsp;
 
 # Welcome to Barrel's GitHub Wiki!
 
