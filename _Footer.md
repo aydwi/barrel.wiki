@@ -1,0 +1,1 @@
+Having trouble? Open an [issue](https://github.com/aydwi/barrel/issues) or start a [discussion](https://github.com/aydwi/barrel/discussions).
