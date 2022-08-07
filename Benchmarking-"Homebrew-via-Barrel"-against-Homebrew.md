@@ -1,4 +1,4 @@
-Barrel ultimately is a tool which invokes `brew` commands in a shell. In doing so, it tries to make sure that its own overhead is negligible. I ran a few benchmarks using [hyperfine](https://github.com/sharkdp/hyperfine) on a Macbook Air (2020), M1 with target architecture `x86_64`, and the results indicate that using Homebrew via Barrel is virtually indistinguishable from using Homebrew directly. Networked and I/O intensive `brew` commands are not used for benchmarking due to inherent runtime unpredictability.
+Barrel ultimately is a tool which invokes `brew` commands in a shell. In doing so, it tries to make sure that its own overhead is negligible. I ran a few benchmarks using [hyperfine](https://github.com/sharkdp/hyperfine) on a Macbook Air (2020), M1 with target architecture `x86_64`, and the results indicate that using Homebrew via Barrel is virtually indistinguishable from using Homebrew directly. Networked and disk I/O intensive `brew` commands are not used for benchmarking due to their inherent unpredictability during execution.
 
 ## Configuration used:
 
