@@ -1,0 +1,36 @@
+Barrel ultimately is a tool which invokes `brew` commands in a shell. In doing so, it tries to make sure that its own overhead is neglegible. I ran a few banchmarks using [hyperfine](https://github.com/sharkdp/hyperfine) on a Macbook Air (2020), M1 with target architecture x86_64, and the results indicate that using Homebrew via Barrel is virtually indistinguishable from using Homebrew directly.
+
+## Configuration used:
+
+**Homebrew:**
+
+```
+macOS: 12.5-x86_64
+HOMEBREW_VERSION: 3.5.8
+HEAD: ff9c2500195cc357d4a06f99d462f8d8a5d37892
+Homebrew Ruby: 2.6.8
+CPU: octa-core 64-bit westmere
+```
+
+**Homebrew via Barrel (Ext):**
+
+```
+macOS: 12.5-x86_64
+Compiler: Apple clang version 13.1.6 (clang-1316.0.21.2.5)
+Target: x86_64-apple-darwin21.6.0
+Build command: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++  -isystem /Users/aydwi/Projects/barrel/install/include -O3 -DNDEBUG -arch x86_64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX12.3.sdk -std=gnu++20 -o CMakeFiles/Ext.dir/main.cpp.o -c /Users/aydwi/Projects/ext/main.cpp"
+```
+
+
+## Benchmark #1
+
+Executing the command `brew config` 100 times.
+
+
+<img width="841" alt="Homebrew" src="https://user-images.githubusercontent.com/29029116/183273970-38d1462a-4ae7-4b3d-a982-6e79b08691a7.png">
+
+_Homebrew_ ↑
+
+<img width="841" alt="Barrel" src="https://user-images.githubusercontent.com/29029116/183273972-1fdc055b-495c-4ecd-bdd1-b92a019d50df.png">
+
+_[Homebrew via Barrel](https://gist.github.com/aydwi/ed63705f7fadf9f5a4a307372f560f48#file-main-cpp)_ ↑
