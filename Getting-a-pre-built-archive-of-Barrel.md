@@ -1,7 +1,7 @@
 You don't have to build Barrel yourself. Get a pre-built archive, and start linking to it.
 
 
-I have set up a [CircleCI instance](https://app.circleci.com/pipelines/github/aydwi/barrel?branch=master) that automatically builds Barrel from every commit to the `master` branch. Simply [**visit the instance**](https://app.circleci.com/pipelines/github/aydwi/barrel?branch=master), select the most recent build and open the job titled "`artifact-build`". From there, you can download a pre-built archive of Barrel pertaining to that commit.
+I have set up a [CircleCI instance](https://app.circleci.com/pipelines/github/aydwi/barrel?branch=master) that automatically builds Barrel from every commit to the `master` branch. Simply [visit the instance](https://app.circleci.com/pipelines/github/aydwi/barrel?branch=master), select the most recent build and open the job titled "`artifact-build`". From there, you can download a pre-built archive of Barrel pertaining to that commit.
 
 
 <img alt="ref"
